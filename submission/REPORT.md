@@ -173,4 +173,4 @@ Năm cơ sở chọn cấu hình:
 Nguồn chính thức đối chiếu 07/12/2026: [Luật 91](https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/91qh.signed.pdf), [NĐ 356](https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/17/356signed-1768638052103952849513.pdf), [TT 09](https://congbao.chinhphu.vn/van-ban/thong-tu-so-09-2020-tt-nhnn-32321/33063.htm). TT 09 hết hiệu lực một phần; không viện dẫn Điều25 đã bị bãi bỏ theo [TT 50 Điều 22(6)](https://datafiles.chinhphu.vn/cpp/files/vbpq/2024/11/50-nhnn.pdf).
 
 ## Ghi chú dùng AI
-ChatGPT/Codex hỗ trợ setup, chạy lệnh, gỡ lỗi môi trường, phân tích và soạn báo cáo. Đã đối chiếu CSV/JSON, sáu gate chưa làm tròn, phép tính, frozen và labkit; số đo do lab.py nguyên bản sinh trên máy này. Các quyết định kiến trúc là giả định/đề xuất, chưa được ngân hàng thẩm định.
+Codex hỗ trợ setup, gỡ lỗi môi trường, phân tích và soạn báo cáo. Đã đối chiếu CSV/JSON, sáu gate chưa làm tròn, phép tính, frozen và labkit; số đo do lab.py nguyên bản sinh trên máy này.
